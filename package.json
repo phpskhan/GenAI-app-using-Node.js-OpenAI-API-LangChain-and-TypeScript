@@ -1,0 +1,22 @@
+{
+  "name": "openai",
+  "version": "1.0.0",
+  "description": "genai_openai",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "node -r ts-node/register src/index.ts"
+  },
+  "keywords": [],
+  "author": "ksabih",
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^5.23.0"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
